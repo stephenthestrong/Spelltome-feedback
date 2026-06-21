@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private account issue (sync, billing, data loss)
+    url: mailto:stephenamazon96@gmail.com
+    about: Don't post private account info publicly. Email instead.
+  - name: TestFlight crash report
+    url: https://testflight.apple.com/
+    about: TestFlight has built-in shake-to-feedback that sends straight to App Store Connect.
